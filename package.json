@@ -1,5 +1,5 @@
 {
-  "name": "@react-native-oh-tpl/react-native-amap3d",
+  "name": "@react-native-ohos/react-native-amap3d",
   "version": "3.2.5-rc.4",
   "description": "react-native 高德地图组件，支持 harmonyOS",
   "license": "MIT",
